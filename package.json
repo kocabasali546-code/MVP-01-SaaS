@@ -1,0 +1,1 @@
+{"name":"mvp-01-saas","version":"1.0.0","private":true,"description":"MVP-01 işletme randevu SaaS","main":"server.js","scripts":{"start":"node server.js","dev":"node server.js"},"dependencies":{"bcryptjs":"^3.0.2","better-sqlite3":"^12.4.1","express":"^5.1.0","express-session":"^1.18.2"}}
